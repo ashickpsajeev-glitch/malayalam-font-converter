@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malayalam Font Converter: Unicode to FML, ML-TT, ML-KV, Scribe</title>
+<meta name="description" content="Turn normal Malayalam text into text that FML, ML-TT, ML-KV, Scribe and Apple Cards fonts can show, and back again. Works with .srt subtitles. Free, and runs in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b5f49'/%3E%3Cpath d='M8 20V11h16v9M8 15h16' stroke='%23ffd24a' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="sort sort-logo" aria-hidden="true"><b lang="ml">അ</b><code>A</code></span>
+    <div>
+      <h1 data-t="title">Malayalam Font Converter</h1>
+      <p data-t="tagline">Turn normal Malayalam text into text that FML, ML-TT, ML-KV, Scribe and Apple Cards fonts can show.</p>
+    </div>
+  </div>
+  <div class="choice lang" role="group" aria-label="Language">
+    <button type="button" data-lang="en" lang="en">English</button>
+    <button type="button" data-lang="ml" lang="ml">മലയാളം</button>
+  </div>
+</header>
+
+<main>
+  <section class="fonts" aria-labelledby="whichFont">
+    <h2 id="whichFont" data-t="whichFont">Which font will you use?</h2>
+    <div class="row">
+      <div class="choice" id="families" role="group" aria-labelledby="whichFont"></div>
+      <button type="button" id="openFont" data-t="openFont">Check with my font file</button>
+      <input type="file" id="fontInput" accept=".ttf,.otf" hidden>
+    </div>
+    <p id="fontStatus" class="status" role="status"></p>
+  </section>
+
+  <section class="work">
+    <div class="pane">
+      <div class="bar">
+        <label for="input" id="inputLabel">Malayalam text</label>
+        <button type="button" class="quiet" id="openFile" data-t="openFile">Open .srt or .txt</button>
+        <button type="button" class="quiet" id="clear" data-t="clear">Clear</button>
+        <input type="file" id="fileInput" accept=".srt,.txt" hidden>
+      </div>
+      <textarea id="input" spellcheck="false" autocomplete="off"></textarea>
+    </div>
+
+    <button type="button" id="swap" class="swap"><span aria-hidden="true">⇄</span> <span id="swapLabel">Old text to Unicode</span></button>
+
+    <div class="pane pane-out">
+      <div class="bar">
+        <h2 id="outputLabel">Paste this into your app</h2>
+        <button type="button" class="quiet" id="save" data-t="save" disabled>Save as file</button>
+        <button type="button" class="primary" id="copy" disabled>Copy</button>
+      </div>
+      <div id="output" class="output" tabindex="0" role="region" aria-labelledby="outputLabel"></div>
+    </div>
+  </section>
+
+  <ul id="notes" class="notes" aria-live="polite"></ul>
+
+  <section id="previewSection" class="preview" hidden>
+    <h2 id="previewLabel">How it looks</h2>
+    <p id="preview" class="preview-text"></p>
+  </section>
+
+  <section class="tray-section" aria-labelledby="trayLabel">
+    <h2 id="trayLabel">Which keys make each letter</h2>
+    <ol id="tray" class="tray"></ol>
+  </section>
+
+  <section class="help">
+    <div>
+      <h2 data-t="howTitle">How to use it</h2>
+      <ol>
+        <li data-t="how1">Choose the family your font belongs to. The font's name tells you: FML, ML-TT, ML-KV, Scribe-ML or Apple cards.</li>
+        <li data-t="how2">Type or paste Malayalam, then press Copy.</li>
+        <li data-t="how3">Paste it in your design or video app and select that font for the text.</li>
+      </ol>
+    </div>
+    <div>
+      <h2 data-t="goodTitle">Good to know</h2>
+      <ul>
+        <li data-t="good1">These fonts have no English letters. English words are marked yellow: give those words an English font in your app.</li>
+        <li data-t="good2">Subtitle files work too. Open an .srt and only the words change; timings and tags stay the same.</li>
+        <li data-t="good3">ണ്ട is stored on a character that some apps hide. When the font has a second ണ്ട, the converter uses that one.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p data-t="private">Everything happens in your browser. Your text and fonts are never uploaded.</p>
+</footer>
+
+<script src="js/converter.js"></script>
+<script src="js/font.js"></script>
+<script src="js/strings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

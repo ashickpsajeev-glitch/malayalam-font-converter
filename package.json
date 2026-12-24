@@ -1,0 +1,9 @@
+{
+  "name": "malayalam-font-converter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Convert Unicode Malayalam to text for FML, ML-TT, ML-KV, Scribe and Apple Cards fonts, and back.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}

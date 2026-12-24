@@ -1,0 +1,12 @@
+node_modules/
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Fonts belong to their makers: never add them here
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
