@@ -2,6 +2,8 @@
 
 Turn normal (Unicode) Malayalam into text that older Malayalam fonts can show: **FML, ML-TT, ML-KV, Scribe** and **Apple Cards**. It also turns text typed for those fonts back into Unicode.
 
+**[Open the converter](https://ashickpsajeev-glitch.github.io/malayalam-font-converter/)**
+
 ![The converter: Malayalam text on the left, the text to paste on the right, and the keys for each letter below](docs/screenshot.png)
 
 Many Malayalam display fonts used in posters and videos do not follow Unicode. They draw Malayalam on ordinary keys: `A` is അ, `I` is ക and `¡` is ക്ക. Normal Malayalam text does not work in them until it is re-spelled, which is what this tool does.
@@ -18,7 +20,9 @@ Many Malayalam display fonts used in posters and videos do not follow Unicode. T
 
 ## Use it
 
-Download this project (**Code**, then **Download ZIP**), unzip it and open `index.html`. There is nothing to install, and it works without internet.
+[Open the converter](https://ashickpsajeev-glitch.github.io/malayalam-font-converter/) and start typing. There is nothing to install.
+
+To use it without internet, download this project (**Code**, then **Download ZIP**), unzip it and open `index.html`.
 
 ## How the font families differ
 
@@ -72,7 +76,7 @@ npm test
 
 ## മലയാളത്തിൽ
 
-FML, ML-TT, ML-KV, Scribe, Apple Cards ഫോണ്ടുകളിൽ സാധാരണ മലയാളം (Unicode) നേരിട്ട് ഉപയോഗിക്കാൻ പറ്റില്ല. ഈ ടൂൾ ടെക്സ്റ്റ് ആ ഫോണ്ടുകൾക്ക് ചേരുന്ന രൂപത്തിലാക്കി തരും, പഴയ ടെക്സ്റ്റ് തിരിച്ച് Unicode ആക്കുകയും ചെയ്യും. ഡൗൺലോഡ് ചെയ്ത് `index.html` തുറന്നാൽ മതി, ഒന്നും ഇൻസ്റ്റാൾ ചെയ്യേണ്ട. നിങ്ങളുടെ ടെക്സ്റ്റും ഫോണ്ടും എവിടേക്കും അപ്‌ലോഡ് ചെയ്യുന്നില്ല.
+FML, ML-TT, ML-KV, Scribe, Apple Cards ഫോണ്ടുകളിൽ സാധാരണ മലയാളം (Unicode) നേരിട്ട് ഉപയോഗിക്കാൻ പറ്റില്ല. ഈ ടൂൾ ടെക്സ്റ്റ് ആ ഫോണ്ടുകൾക്ക് ചേരുന്ന രൂപത്തിലാക്കി തരും, പഴയ ടെക്സ്റ്റ് തിരിച്ച് Unicode ആക്കുകയും ചെയ്യും. [ഇവിടെ തുറന്ന്](https://ashickpsajeev-glitch.github.io/malayalam-font-converter/) നേരിട്ട് ഉപയോഗിക്കാം, ഒന്നും ഇൻസ്റ്റാൾ ചെയ്യേണ്ട. ഇന്റർനെറ്റ് ഇല്ലാതെ ഉപയോഗിക്കാൻ ഡൗൺലോഡ് ചെയ്ത് `index.html` തുറക്കുക. നിങ്ങളുടെ ടെക്സ്റ്റും ഫോണ്ടും എവിടേക്കും അപ്‌ലോഡ് ചെയ്യുന്നില്ല.
 
 ## License
 
